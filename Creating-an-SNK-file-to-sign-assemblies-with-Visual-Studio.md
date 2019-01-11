@@ -6,6 +6,6 @@ Run the following command to generate SNK (key) file.
 
 If you want to get Public key hash / token, run the following set of commands.
 
-`sn -p <YOUR SNK FILE NAME>.snk <YOUR PUBLIC KEY FILE NAME>.PublicKey
+`sn -p <YOUR SNK FILE NAME>.snk <YOUR PUBLIC KEY FILE NAME>.PublicKey`
 
-sn -tp <YOUR PUBLIC KEY FILE NAME>.PublicKey`
+`sn -tp <YOUR PUBLIC KEY FILE NAME>.PublicKey`
